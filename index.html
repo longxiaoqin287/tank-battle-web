@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>坦克大战</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    body { background:#0a0d12; }
+  </style>
+</head>
+<body>
+  <div id="ui">
+    <div id="title">TANK BATTLE</div>
+    <div id="controls">
+      <button id="btnStart">开始游戏</button>
+      <button id="btnRestart" hidden>重新开始</button>
+      <button id="btnPause" hidden>暂停</button>
+    </div>
+    <div id="hud">
+      <span id="score">分数: 0</span>
+      <span id="lives">生命: 3</span>
+      <span id="fps">FPS: --</span>
+    </div>
+  </div>
+  <div id="game-wrapper">
+    <canvas id="game" width="832" height="832"></canvas>
+  </div>
+
+  <script type="module" src="src/main.js"></script>
+  <noscript>需要启用 JavaScript 来运行游戏。</noscript>
+</body>
+</html>
+
+
